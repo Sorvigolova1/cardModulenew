@@ -1,7 +1,20 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+    distDir: '.next',
+
+    images: {
+        domains: ['picsum.photos', 'localhost'],
+        remotePatterns: [
+            {
+                protocol: 'https',
+                hostname: '**',
+            },
+        ],
+    },
+
+    reactStrictMode: true,
 };
 
-export default nextConfig;
+
+module.exports = nextConfig;
