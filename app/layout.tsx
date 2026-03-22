@@ -28,9 +28,12 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={cn("h-full", "antialiased", geistSans.variable, geistMono.variable, "font-sans", inter.variable)}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+          <body style={{
+              background: "linear-gradient(145deg, #f4f7fc 0%, #eef2f5 100%)",
+              minHeight: "100vh"
+          }}>{children}</body>
     </html>
   );
 }
+//className = { cn("h-full", "antialiased", geistSans.variable, geistMono.variable, "font-sans", inter.variable) }
