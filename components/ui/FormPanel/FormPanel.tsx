@@ -43,12 +43,12 @@ const FormPanel = ({ product, onProductChange }: FormPanelProps) => {
 
     const handleReset = () => {
         onProductChange({
-            name: 'Смарт-часы Horizon X',
-            price: '12990',
-            category: 'Электроника',
-            description: 'Водонепроницаемый корпус, AMOLED-дисплей 1.8", до 7 дней работы без подзарядки. Идеально для активного образа жизни.',
-            url: 'https://picsum.photos/id/0/400/200',
-            inStock: true,
+            name: '',
+            price: '',
+            category: '',
+            description: '',
+            url: '',
+            inStock: false,
             isFeatured: false
         })
     }
